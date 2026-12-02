@@ -6,7 +6,7 @@
 
 `Translator for Command Palette` 是 Windows Command Palette 的翻譯擴充功能。它把翻譯、語言選擇、結果複製與開啟原始翻譯網站整合在同一個 Command Palette 工作流程裡。
 
-專案已升級至 `.NET 10`，主程式以 MSIX 封裝為 Command Palette extension，支援 `win-x64` 與 `win-arm64` 發佈。
+專案已升級至 `.NET 11`，主程式以 MSIX 封裝為 Command Palette extension，支援 `win-x64` 與 `win-arm64` 發佈。
 
 ## 畫面預覽
 
@@ -140,8 +140,8 @@ Command Palette extension settings 目前提供三個設定：
 ### 環境需求
 
 - Windows 11
-- Visual Studio 2022，含 .NET / Windows app 開發相關工作負載
-- .NET 10 SDK
+- Visual Studio 2026，含 .NET / Windows app 開發相關工作負載
+- .NET 11 SDK
 - Windows SDK / MSIX 建置工具
 - 可連網環境，因為 provider 會呼叫公開 Web endpoint
 

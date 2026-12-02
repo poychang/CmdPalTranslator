@@ -6,7 +6,7 @@ https://learn.microsoft.com/zh-tw/windows/powertoys/command-palette/publish-exte
 ## 正式發布前準備
 
 1. 確認本機或 CI 具備必要工具：
-   - .NET SDK 10.x，因為此專案目前使用 `net10.0-windows10.0.26100.0`
+   - .NET SDK 11.x，因為此專案目前使用 `net11.0-windows10.0.26100.0`
    - Inno Setup 6，用來產生 EXE 安裝檔
    - GitHub CLI，方便觸發 workflow 與檢查 release
    - WingetCreate，用來建立或更新 WinGet manifest
@@ -60,7 +60,7 @@ wingetcreate new "https://github.com/poychang/CmdPalTranslator/releases/download
 
 `Build and Release Installers` workflow 會：
 
-1. 安裝 .NET 10
+1. 安裝 .NET 11
 2. 安裝 Inno Setup
 3. 還原套件
 4. 執行 Unit tests

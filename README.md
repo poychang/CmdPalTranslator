@@ -6,7 +6,7 @@ Languages: English | [繁體中文](README.zh-TW.md)
 
 `Translator for Command Palette` is a translation extension for Windows Command Palette. It brings translation, language selection, copying results, and opening the original translation website into a single Command Palette workflow.
 
-The project has been upgraded to `.NET 10`. The main app is packaged as an MSIX Command Palette extension and supports `win-x64` and `win-arm64` releases.
+The project has been upgraded to `.NET 11`. The main app is packaged as an MSIX Command Palette extension and supports `win-x64` and `win-arm64` releases.
 
 ## Screenshots
 
@@ -140,8 +140,8 @@ The currently built-in language codes are:
 ### Requirements
 
 - Windows 11
-- Visual Studio 2022 with .NET / Windows app development workloads
-- .NET 10 SDK
+- Visual Studio 2026 with .NET / Windows app development workloads
+- .NET 11 SDK
 - Windows SDK / MSIX build tools
 - Network access, because providers call public web endpoints
 
