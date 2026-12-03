@@ -28,7 +28,7 @@
 - 支援 `text >> languageCode` 查詢語法，直接覆寫單次翻譯的目標語言。
 - 可在 extension settings 的 `Translate operator` 自訂查詢運算子，例如改成 `=>`。
 - 翻譯結果可直接複製，也可從更多操作複製原文或開啟 Bing / Google / Aliyun 翻譯網頁。
-- Google provider 會在回應包含字典資料時一併顯示 Dictionary 項目。
+- Google provider 會在回應包含字典資料時一併顯示 Dictionary 項目。當結果包含至少兩種已知詞性時，可從結果的更多操作查看各詞性字典項目數量圖表。數量僅計算本次回應，不是使用紀錄；未標示詞性的項目不列入計算。較舊的 Command Palette 版本若不支援圖表，仍會顯示文字摘要。
 - 內建 `Supported Languages` 頁面，可瀏覽語言代碼並複製範例查詢。
 - 翻譯輸入採用短延遲更新，避免每次按鍵都立即送出請求。
 

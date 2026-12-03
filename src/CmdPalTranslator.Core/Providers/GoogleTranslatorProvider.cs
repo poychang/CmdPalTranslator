@@ -64,7 +64,8 @@ namespace CmdPalTranslator.Core.Providers
                         Subtitle: dictionaryEntry.Pos ?? "Dictionary",
                         CopyText: term,
                         Description: $"{dictionaryEntry.Pos}: {term}",
-                        Category: "Dictionary"));
+                        Category: "Dictionary",
+                        PartOfSpeech: dictionaryEntry.Pos));
                 }
             }
 

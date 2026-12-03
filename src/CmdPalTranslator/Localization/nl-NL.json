@@ -46,6 +46,10 @@
   "Page.Main.Item.Details.Category.Key": "Categorie",
   "Page.Main.Item.Details.DefaultCategory": "Vertaling",
 
+  "Page.DictionaryChart.Action": "Woordenboekverdeling bekijken",
+  "Page.DictionaryChart.Title": "Woordenboekitems per woordsoort",
+  "Page.DictionaryChart.Description": "Aantallen in dit antwoord; items zonder woordsoort zijn uitgesloten. De vertaalprovider levert de labels.",
+
   "Page.TargetLanguage.Name": "Vertaalinstellingen",
   "Page.TargetLanguage.Title": "Doeltaal",
   "Page.TargetLanguage.Current.Title": "Huidige doeltaal",

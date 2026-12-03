@@ -73,8 +73,10 @@ internal sealed partial class CmdPalTranslatorPage : DynamicListPage, IDisposabl
         try
         {
             TranslationResponse translation = provider.Translate(query, default);
+            DictionaryChartData? chartData = DictionaryChartData.Create(translation.Entries);
+            DictionaryChartPage? chartPage = chartData is null ? null : new DictionaryChartPage(chartData);
             return [.. translation.Entries
-                .Select(entry => BuildTranslationItem(entry, translation, query))
+                .Select(entry => BuildTranslationItem(entry, translation, query, chartPage))
                 .Cast<IListItem>()];
         }
         catch (Exception ex)
@@ -186,7 +188,7 @@ internal sealed partial class CmdPalTranslatorPage : DynamicListPage, IDisposabl
         ];
     }
 
-    private static ListItem BuildTranslationItem(TranslationEntry entry, TranslationResponse response, ParsedTranslationQuery query)
+    private static ListItem BuildTranslationItem(TranslationEntry entry, TranslationResponse response, ParsedTranslationQuery query, DictionaryChartPage? chartPage)
     {
         string subtitle = string.IsNullOrWhiteSpace(entry.Subtitle)
             ? response.ProviderDisplayName
@@ -205,6 +207,14 @@ internal sealed partial class CmdPalTranslatorPage : DynamicListPage, IDisposabl
             moreCommands.Add(new CommandContextItem(new OpenUrlCommand(response.WebUri.ToString()))
             {
                 Title = LocalizationService.Instance.Get("Page.Main.Item.OpenIn.Title", response.ProviderDisplayName),
+            });
+        }
+
+        if (chartPage is not null)
+        {
+            moreCommands.Add(new CommandContextItem(chartPage)
+            {
+                Title = LocalizationService.Instance.Get("Page.DictionaryChart.Action"),
             });
         }
 

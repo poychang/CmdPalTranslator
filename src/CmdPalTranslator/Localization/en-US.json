@@ -46,6 +46,10 @@
   "Page.Main.Item.Details.Category.Key": "Category",
   "Page.Main.Item.Details.DefaultCategory": "Translation",
 
+  "Page.DictionaryChart.Action": "View dictionary breakdown",
+  "Page.DictionaryChart.Title": "Dictionary entries by part of speech",
+  "Page.DictionaryChart.Description": "Counts in this response; entries without a part of speech are excluded. Labels are supplied by the translation provider.",
+
   "Page.TargetLanguage.Name": "Translation Settings",
   "Page.TargetLanguage.Title": "Target Language",
   "Page.TargetLanguage.Current.Title": "Current target language",

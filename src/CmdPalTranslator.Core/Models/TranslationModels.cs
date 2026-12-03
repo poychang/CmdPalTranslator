@@ -11,7 +11,8 @@
         string Subtitle,
         string CopyText,
         string? Description = null,
-        string? Category = null);
+        string? Category = null,
+        string? PartOfSpeech = null);
 
     internal sealed record TranslationResponse(
         string ProviderId,

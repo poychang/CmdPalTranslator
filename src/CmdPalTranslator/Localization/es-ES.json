@@ -46,6 +46,10 @@
   "Page.Main.Item.Details.Category.Key": "Categoría",
   "Page.Main.Item.Details.DefaultCategory": "Traducción",
 
+  "Page.DictionaryChart.Action": "Ver distribución del diccionario",
+  "Page.DictionaryChart.Title": "Entradas del diccionario por categoría gramatical",
+  "Page.DictionaryChart.Description": "Recuentos de esta respuesta; se excluyen las entradas sin categoría gramatical. Las etiquetas las proporciona el servicio de traducción.",
+
   "Page.TargetLanguage.Name": "Configuración de traducción",
   "Page.TargetLanguage.Title": "Idioma de destino",
   "Page.TargetLanguage.Current.Title": "Idioma de destino actual",

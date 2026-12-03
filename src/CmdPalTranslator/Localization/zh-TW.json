@@ -46,6 +46,10 @@
   "Page.Main.Item.Details.Category.Key": "類別",
   "Page.Main.Item.Details.DefaultCategory": "翻譯",
 
+  "Page.DictionaryChart.Action": "查看字典詞性分布",
+  "Page.DictionaryChart.Title": "各詞性的字典項目數量",
+  "Page.DictionaryChart.Description": "數量僅計算本次回應；未標示詞性的項目不列入計算。詞性名稱由翻譯服務提供。",
+
   "Page.TargetLanguage.Name": "翻譯設定",
   "Page.TargetLanguage.Title": "目標語言",
   "Page.TargetLanguage.Current.Title": "目前目標語言",

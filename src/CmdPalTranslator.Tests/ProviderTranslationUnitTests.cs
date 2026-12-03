@@ -96,7 +96,11 @@ namespace CmdPalTranslator.Tests
                     ? """
                 {
                   "sentences": [{ "trans": "apple" }],
-                  "dict": [{ "pos": "noun", "terms": ["apple", "pome"] }],
+                  "dict": [
+                    { "pos": "noun", "terms": ["apple", "pome"] },
+                    { "pos": "verb", "terms": ["apple"] },
+                    { "terms": ["unknown"] }
+                  ],
                   "src": "zh-TW"
                 }
                 """
@@ -126,6 +130,10 @@ namespace CmdPalTranslator.Tests
 
             CollectionAssert.Contains([.. zhToEn.Entries.Select(entry => entry.Title)], "apple", StringComparer.OrdinalIgnoreCase);
             CollectionAssert.Contains([.. enToZh.Entries.Select(entry => entry.Title)], "蘋果");
+            Assert.AreEqual("noun", zhToEn.Entries[1].PartOfSpeech);
+            Assert.AreEqual("verb", zhToEn.Entries[3].PartOfSpeech);
+            Assert.IsNull(zhToEn.Entries[4].PartOfSpeech);
+            Assert.IsNotNull(CmdPalTranslator.Core.Services.DictionaryChartData.Create(zhToEn.Entries));
             Assert.Contains(uri => uri.Contains("sl=zh-TW", StringComparison.Ordinal) && uri.Contains("tl=en", StringComparison.Ordinal), requestUris);
             Assert.Contains(uri => uri.Contains("sl=en", StringComparison.Ordinal) && uri.Contains("tl=zh-TW", StringComparison.Ordinal), requestUris);
         }

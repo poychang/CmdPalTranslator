@@ -46,6 +46,10 @@
   "Page.Main.Item.Details.Category.Key": "类别",
   "Page.Main.Item.Details.DefaultCategory": "翻译",
 
+  "Page.DictionaryChart.Action": "查看词典词性分布",
+  "Page.DictionaryChart.Title": "各词性的词典条目数量",
+  "Page.DictionaryChart.Description": "数量仅统计本次响应；未标示词性的条目不计入。词性名称由翻译服务提供。",
+
   "Page.TargetLanguage.Name": "翻译设置",
   "Page.TargetLanguage.Title": "目标语言",
   "Page.TargetLanguage.Current.Title": "当前目标语言",

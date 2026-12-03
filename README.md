@@ -28,7 +28,7 @@ The project has been upgraded to `.NET 11`. The main app is packaged as an MSIX 
 - Supports the `text >> languageCode` query syntax to override the target language for a single translation.
 - Lets you customize the query operator from `Translate operator` in the extension settings, for example by changing it to `=>`.
 - Translation results can be copied directly. More actions can also copy the original text or open the Bing / Google / Aliyun Translate webpage.
-- The Google provider also shows Dictionary items when dictionary data is included in the response.
+- The Google provider also shows Dictionary items when dictionary data is included in the response. When at least two known parts of speech are available, use the result's more actions to view a chart of dictionary entries by part of speech. Counts are for the current response only, not usage history; unlabeled entries are excluded. Older Command Palette versions show a text summary if charts are unavailable.
 - Includes a built-in `Supported Languages` page for browsing language codes and copying example queries.
 - Translation input uses a short delayed update to avoid sending a request on every keystroke.
 
